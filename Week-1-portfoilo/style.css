@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #b2f1e8, #7fd1c7);
+    color: #0f172a;
+}
+
+/* NAVBAR */
+header {
+    background: rgba(255,255,255,0.6);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #0f172a;
+    font-weight: 500;
+}
+
+.hamburger {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-left: 10%;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    line-height: 1.1;
+}
+
+.hero-content p {
+    margin: 20px 0;
+    font-size: 1.1rem;
+}
+
+.btn {
+    padding: 12px 28px;
+    background: #0f766e;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+}
+
+/* SECTIONS */
+.section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+/* GLASS */
+.glass {
+    background: rgba(255,255,255,0.55);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    margin: 40px auto;
+    padding: 60px;
+    max-width: 1000px;
+}
+
+/* SKILLS */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.skills-grid div {
+    background: rgba(255,255,255,0.6);
+    padding: 15px;
+    border-radius: 20px;
+}
+
+/* PROJECTS */
+.project-card {
+    background: rgba(255,255,255,0.7);
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 20px;
+}
+
+/* CONTACT */
+.dark {
+    background: #0f172a;
+    color: #fff;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #0f172a;
+    color: #fff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        position: absolute;
+        right: 0;
+        top: 60px;
+        background: rgba(255,255,255,0.9);
+        flex-direction: column;
+        width: 200px;
+    }
+
+    .nav-links li {
+        margin: 15px;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .hero {
+        padding: 0 10%;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 2.8rem;
+    }
+}

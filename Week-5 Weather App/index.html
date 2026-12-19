@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Premium Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="rain"></canvas>
+
+<div class="weather-card">
+  <h1>☁️ Weather App</h1>
+
+  <p id="time"></p>
+
+  <div class="search-box">
+    <input type="text" id="cityInput" placeholder="Enter city">
+    <button onclick="getWeatherFromInput()">Search</button>
+    <button onclick="startVoice()">🎤</button>
+  </div>
+
+  <button onclick="getLocationWeather()">📍 Use My Location</button>
+  <button onclick="toggleMode()">🌙 Mode</button>
+
+  <div id="loader" class="loader"></div>
+
+  <div id="weatherInfo" class="weather-info" style="display:none;">
+    <h2 id="location"></h2>
+    <img id="icon" alt="">
+    <p id="temperature"></p>
+    <p id="humidity"></p>
+    <p id="wind"></p>
+    <p id="condition"></p>
+    <button onclick="toggleUnit()">°C / °F</button>
+  </div>
+
+  <div id="forecast" class="forecast"></div>
+  <iframe id="map"></iframe>
+
+  <p id="error" class="error"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

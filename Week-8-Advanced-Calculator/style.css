@@ -1,0 +1,90 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial;
+  background: #1e1e1e;
+  color: white;
+  transition: 0.3s;
+}
+
+.light-mode {
+  background: #f4f4f4;
+  color: black;
+}
+
+.calculator {
+  background: #2c2c2c;
+  padding: 20px;
+  border-radius: 12px;
+  width: 360px;
+  transition: 0.3s;
+}
+
+.light-mode .calculator {
+  background: white;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.theme-btn {
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 18px;
+}
+
+#display {
+  width: 100%;
+  height: 45px;
+  margin: 10px 0;
+  text-align: right;
+  font-size: 20px;
+  padding: 5px;
+}
+
+.history {
+  font-size: 14px;
+  text-align: right;
+  min-height: 18px;
+  color: #aaa;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+button {
+  padding: 12px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  background: #4b4b4b;
+  color: white;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #6c6c6c;
+}
+
+.zero {
+  grid-column: span 2;
+}
+
+.light-mode button {
+  background: #ddd;
+  color: black;
+}
+
+.light-mode button:hover {
+  background: #bbb;
+}

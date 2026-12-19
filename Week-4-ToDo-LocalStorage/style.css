@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+  transition: 0.3s;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.todo-container {
+  width: 380px;
+  max-height: 600px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 25px;
+  color: #fff;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.4);
+  overflow-y: auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.input-box {
+  display: flex;
+  gap: 10px;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.input-box button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #00c6ff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#search {
+  width: 100%;
+  margin-top: 10px;
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+}
+
+#stats {
+  margin-top: 10px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+ul {
+  list-style: none;
+  margin-top: 15px;
+}
+
+li {
+  background: rgba(255,255,255,0.2);
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  animation: slideIn 0.3s ease;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Hover wiggle animation */
+li:hover {
+  transform: scale(1.02) rotate(-1deg);
+}
+
+li button {
+  background: red;
+  border: none;
+  color: #fff;
+  border-radius: 50%;
+  padding: 5px 9px;
+  cursor: pointer;
+}
+
+.theme-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #ffd369;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Light Mode */
+.light-mode {
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+}
+
+.light-mode .todo-container {
+  color: #000;
+  background: rgba(0,0,0,0.1);
+}
+
+/* Slide-in animation */
+@keyframes slideIn {
+  0% {opacity:0; transform: translateY(-10px);}
+  100% {opacity:1; transform: translateY(0);}
+}
+
+/* Mobile friendly */
+@media (max-width: 480px) {
+  .todo-container {
+    width: 90%;
+  }
+
+  .input-box input, #search {
+    font-size: 14px;
+  }
+}

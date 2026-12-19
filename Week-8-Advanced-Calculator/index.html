@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Scientific Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator">
+  
+  <div class="top">
+    <h2>Scientific Calculator</h2>
+    <button onclick="toggleTheme()" class="theme-btn">🌙</button>
+  </div>
+
+  <div class="history" id="history"></div>
+  <input type="text" id="display" readonly>
+
+  <div class="buttons">
+    <!-- Row 1 -->
+    <button onclick="clearAll()">AC</button>
+    <button onclick="deleteLast()">⌫</button>
+    <button onclick="calculatePercentage()">%</button>
+    <button onclick="appendOperator('/')">÷</button>
+
+    <!-- Row 2 -->
+    <button onclick="appendFunction('Math.sin')">sin</button>
+    <button onclick="appendFunction('Math.cos')">cos</button>
+    <button onclick="appendFunction('Math.tan')">tan</button>
+    <button onclick="appendOperator('*')">×</button>
+
+    <!-- Row 3 -->
+    <button onclick="calculateSquare()">x²</button>
+    <button onclick="calculateSqrt()">√</button>
+    <button onclick="appendOperator('^')">^</button>
+    <button onclick="appendOperator('-')">−</button>
+
+    <!-- Row 4 -->
+    <button onclick="appendNumber('7')">7</button>
+    <button onclick="appendNumber('8')">8</button>
+    <button onclick="appendNumber('9')">9</button>
+    <button onclick="appendOperator('+')">+</button>
+
+    <!-- Row 5 -->
+    <button onclick="appendNumber('4')">4</button>
+    <button onclick="appendNumber('5')">5</button>
+    <button onclick="appendNumber('6')">6</button>
+    <button onclick="calculate()">=</button>
+
+    <!-- Row 6 -->
+    <button onclick="appendNumber('1')">1</button>
+    <button onclick="appendNumber('2')">2</button>
+    <button onclick="appendNumber('3')">3</button>
+    <button onclick="appendOperator('!')">n!</button>
+
+    <!-- Row 7 -->
+    <button onclick="appendNumber('0')" class="zero">0</button>
+    <button onclick="appendNumber('.')">.</button>
+    <button onclick="appendConstant('Math.PI')">π</button>
+    <button onclick="appendConstant('Math.E')">e</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopEasy - Cart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">ShopEasy</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="cart.html" class="active">Cart</a></li>
+    <li><a href="orders.html">Orders</a></li>
+    <li><a href="profile.html">You</a></li>
+  </ul>
+</nav>
+
+<header>
+  <h1>Your Cart 🛒</h1>
+</header>
+
+<main class="cart-panel">
+  <ul id="cart"></ul>
+  <h3 id="total">Total: ₹0</h3>
+  <button id="checkoutBtn">Checkout</button>
+</main>
+
+<!-- Checkout Modal -->
+<div id="checkoutModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Order Summary</h2>
+    <ul id="checkoutItems"></ul>
+    <h3 id="checkoutTotal">Total: ₹0</h3>
+    <button id="confirmBtn">Confirm Purchase</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

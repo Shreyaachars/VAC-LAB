@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Final Year Image Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Professional Image Gallery</h1>
+
+<div class="gallery">
+  <img src="images/img1.jpg" alt="Mountain View">
+  <img src="images/img2.jpg" alt="City Night">
+  <img src="images/img3.jpg" alt="Forest Path">
+  <img src="images/img4.jpg" alt="Beach Sunset">
+  <img src="images/img5.jpg" alt="Snow Landscape">
+  <img src="images/img6.jpg" alt="Desert Dunes">
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-content">
+    <span class="close">&times;</span>
+    <img id="lightbox-img">
+    <p id="caption"></p>
+
+    <div class="controls">
+      <button id="prev">Prev</button>
+      <button id="next">Next</button>
+      <button id="download">Download</button>
+      <button id="slideshow">Start Slideshow</button>
+    </div>
+
+    <div class="thumbnails" id="thumbnails"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

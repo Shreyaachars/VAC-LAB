@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Amazon App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">Mini Amazon</div>
+    <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+      <li><a href="orders.html">Orders</a></li>
+      <li><a href="profile.html">You</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home / Products -->
+  <main id="home" class="products">
+
+    <div class="product-card" data-name="Bag" data-price="1200">
+      <img src="images/Bag.jpg" alt="Bag">
+      <h3>Bag</h3>
+      <p class="price">₹1200</p>
+      <input type="number" class="qty" value="1" min="1">
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-name="Bouquet" data-price="800">
+      <img src="images/Bouquet.jpg" alt="Bouquet">
+      <h3>Bouquet</h3>
+      <p class="price">₹800</p>
+      <input type="number" class="qty" value="1" min="1">
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-name="Bracelet" data-price="500">
+      <img src="images/Bracelet.jpg" alt="Bracelet">
+      <h3>Bracelet</h3>
+      <p class="price">₹500</p>
+      <input type="number" class="qty" value="1" min="1">
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-name="Ceramic Mugs" data-price="350">
+      <img src="images/Ceramic Mugs.jpg" alt="Ceramic Mugs">
+      <h3>Ceramic Mugs</h3>
+      <p class="price">₹350</p>
+      <input type="number" class="qty" value="1" min="1">
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-name="Digital Camera" data-price="15000">
+      <img src="images/Digital camera.jpg" alt="Digital Camera">
+      <h3>Digital Camera</h3>
+      <p class="price">₹15000</p>
+      <input type="number" class="qty" value="1" min="1">
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-name="Dolls" data-price="1200">
+      <img src="images/Dolls.jpg" alt="Dolls">
+      <h3>Dolls</h3>
+      <p class="price">₹1200</p>
+      <input type="number" class="qty" value="1" min="1">
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-name="Headphone" data-price="3000">
+      <img src="images/Headphone.jpg" alt="Headphone">
+      <h3>Headphone</h3>
+      <p class="price">₹3000</p>
+      <input type="number" class="qty" value="1" min="1">
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-name="Jacket" data-price="4500">
+      <img src="images/Jacket.jpg" alt="Jacket">
+      <h3>Jacket</h3>
+      <p class="price">₹4500</p>
+      <input type="number" class="qty" value="1" min="1">
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-name="Keyboard" data-price="2500">
+      <img src="images/Keyboard.jpg" alt="Keyboard">
+      <h3>Keyboard</h3>
+      <p class="price">₹2500</p>
+      <input type="number" class="qty" value="1" min="1">
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-name="Keychains" data-price="200">
+      <img src="images/Keychains.jpg" alt="Keychains">
+      <h3>Keychains</h3>
+      <p class="price">₹200</p>
+      <input type="number" class="qty" value="1" min="1">
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-name="Lamp" data-price="1500">
+      <img src="images/Lamp.jpg" alt="Lamp">
+      <h3>Lamp</h3>
+      <p class="price">₹1500</p>
+      <input type="number" class="qty" value="1" min="1">
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-name="Mirror" data-price="1000">
+      <img src="images/Mirror.jpg" alt="Mirror">
+      <h3>Mirror</h3>
+      <p class="price">₹1000</p>
+      <input type="number" class="qty" value="1" min="1">
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-name="Monitor" data-price="10000">
+      <img src="images/Monitor.jpg" alt="Monitor">
+      <h3>Monitor</h3>
+      <p class="price">₹10000</p>
+      <input type="number" class="qty" value="1" min="1">
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-name="Mouse" data-price="1200">
+      <img src="images/Mouse.jpg" alt="Mouse">
+      <h3>Mouse</h3>
+      <p class="price">₹1200</p>
+      <input type="number" class="qty" value="1" min="1">
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-name="Outdoor Plant Pot" data-price="700">
+      <img src="images/Outdoor plant pot.jpg" alt="Outdoor Plant Pot">
+      <h3>Outdoor Plant Pot</h3>
+      <p class="price">₹700</p>
+      <input type="number" class="qty" value="1" min="1">
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-name="Smartphone" data-price="15000">
+      <img src="images/Smartphone.jpg" alt="Smartphone">
+      <h3>Smartphone</h3>
+      <p class="price">₹15000</p>
+      <input type="number" class="qty" value="1" min="1">
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-name="SmartWatch" data-price="5000">
+      <img src="images/SmartWatch.jpg" alt="SmartWatch">
+      <h3>SmartWatch</h3>
+      <p class="price">₹5000</p>
+      <input type="number" class="qty" value="1" min="1">
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-name="Sofa" data-price="25000">
+      <img src="images/Sofa.jpg" alt="Sofa">
+      <h3>Sofa</h3>
+      <p class="price">₹25000</p>
+      <input type="number" class="qty" value="1" min="1">
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-name="Tablet" data-price="12000">
+      <img src="images/Tablet.jpg" alt="Tablet">
+      <h3>Tablet</h3>
+      <p class="price">₹12000</p>
+      <input type="number" class="qty" value="1" min="1">
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

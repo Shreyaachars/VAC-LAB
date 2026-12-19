@@ -1,0 +1,79 @@
+/* Common Styles */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+}
+
+/* Card Styles (Login & Dashboard) */
+.login-card, .dashboard-card {
+  background: rgba(0, 0, 0, 0.75);
+  padding: 40px 50px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+  max-width: 400px;
+  width: 90%;
+  transition: all 0.3s ease;
+}
+
+.login-card h1, .dashboard-card h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+/* Input Fields */
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+/* Buttons */
+.login-card button, .logout-btn {
+  padding: 12px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #3498db;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-card button:hover, .logout-btn:hover {
+  background: #2980b9;
+}
+
+/* Error Message */
+.error-msg {
+  color: #ff4d4d;
+  margin-top: 10px;
+}
+
+/* Responsive Design */
+@media(max-width: 480px) {
+  .login-card, .dashboard-card {
+    padding: 30px 20px;
+  }
+  .login-card h1, .dashboard-card h1 {
+    font-size: 28px;
+  }
+  .login-card input {
+    font-size: 14px;
+    padding: 10px;
+  }
+  .login-card button, .logout-btn {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}

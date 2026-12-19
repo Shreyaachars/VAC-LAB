@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do Pro | Fun Edition</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="todo-container">
+    <h1>✨ My Fun To-Do List</h1>
+
+    <div class="input-box">
+      <input type="text" id="taskInput" placeholder="Enter a new task">
+      <button onclick="addTask()">Add</button>
+    </div>
+
+    <input type="text" id="search" placeholder="🔍 Search tasks..." onkeyup="filterTasks()">
+
+    <p id="stats">0 Tasks</p>
+
+    <ul id="taskList"></ul>
+
+    <button class="theme-btn" onclick="toggleTheme()">🌙 Toggle Theme</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
